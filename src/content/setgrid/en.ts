@@ -15,6 +15,10 @@ const en: SetgridContent = {
     ctaSupport: "Ask a question",
     ctaFeatures: "See the app",
   },
+  devices: {
+    title: "One app, every screen",
+    text: "Setgrid runs on iPhone, Android and the web. On the iPhone 18 Pro, the Galaxy S26 Ultra or the folding iPhone Duo: your workout looks right, folded or open.",
+  },
   featuresTitle: "What it does",
   features: [
     {

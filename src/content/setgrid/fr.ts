@@ -20,6 +20,10 @@ const fr: SetgridContent = {
     ctaSupport: "Poser une question",
     ctaFeatures: "Voir l'app",
   },
+  devices: {
+    title: "Une app, tous les écrans",
+    text: "Setgrid fonctionne sur iPhone, Android et le web. Sur l'iPhone 18 Pro, le Galaxy S26 Ultra ou l'iPhone Duo pliable : ta séance s'affiche bien, fermé ou ouvert.",
+  },
   featuresTitle: "Ce que fait l'app",
   features: [
     {

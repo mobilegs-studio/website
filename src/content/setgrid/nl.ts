@@ -15,6 +15,10 @@ const nl: SetgridContent = {
     ctaSupport: "Stel een vraag",
     ctaFeatures: "Bekijk de app",
   },
+  devices: {
+    title: "Eén app, elk scherm",
+    text: "Setgrid werkt op iPhone, Android en het web. Op de iPhone 18 Pro, de Galaxy S26 Ultra of de vouwbare iPhone Duo: je training ziet er goed uit, dicht of open.",
+  },
   featuresTitle: "Wat de app doet",
   features: [
     {

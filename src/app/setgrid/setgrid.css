@@ -28,104 +28,346 @@
   backdrop-filter: blur(6px);
 }
 
-/* Phone mock-up. Every size is a percentage of the frame width, so the frame
-   scales with the screenshot at any width. */
-.sg-device {
-  position: relative;
-  padding: 2.2%;
-  border-radius: 11% / 5.4%;
-  background: linear-gradient(
-    145deg,
-    #8b93a1 0%,
-    #3b4250 14%,
-    #11161d 38%,
-    #0a0e13 62%,
-    #39404d 86%,
-    #7d8595 100%
-  );
-  box-shadow:
-    0 0 0 1px rgba(0, 0, 0, 0.6),
-    0 1px 0 rgba(255, 255, 255, 0.22) inset,
-    0 34px 70px -26px rgba(0, 0, 0, 0.9);
+/* Device mock-ups (components/setgrid/devices.tsx). ".sg-dev" and ".sg-duo" are
+   size containers: everything inside is in cqw, so a device scales with the
+   width its wrapper gets. */
+.sg-dev,
+.sg-duo {
+  container-type: inline-size;
 }
 
-.sg-device-screen {
+.sg-dev-body {
+  position: relative;
+  padding: 1.1cqw;
+  border-radius: 15.5cqw;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.55),
+    0 0.4cqw 0 rgba(255, 255, 255, 0.3) inset,
+    0 12cqw 24cqw -9cqw rgba(0, 0, 0, 0.9);
+}
+
+.sg-dev-bezel {
+  padding: 1.9cqw;
+  border-radius: 14.4cqw;
+  background: #000;
+}
+
+.sg-dev-screen {
   position: relative;
   overflow: hidden;
-  border-radius: 9.4% / 4.5%;
+  border-radius: 12.5cqw;
   background: #000;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.9) inset;
 }
 
-/* Status bar area with the dynamic island. */
-.sg-device-status {
+/* iPhone 18 Pro: light titanium rail, tight corners, small Dynamic Island. */
+.sg-dev-iphone .sg-dev-body {
+  background: linear-gradient(
+    140deg,
+    #dfe9f0 0%,
+    #93a4b1 12%,
+    #56636e 34%,
+    #414c56 60%,
+    #8898a5 86%,
+    #e4edf3 100%
+  );
+}
+
+/* Galaxy S26 Ultra: dark titanium, squarer corners, punch-hole camera. */
+.sg-dev-galaxy .sg-dev-body {
+  border-radius: 10.5cqw;
+  background: linear-gradient(
+    140deg,
+    #7b7f86 0%,
+    #3a3d43 14%,
+    #17191d 40%,
+    #101215 62%,
+    #35383e 86%,
+    #74787f 100%
+  );
+}
+
+.sg-dev-galaxy .sg-dev-bezel {
+  padding: 1.5cqw;
+  border-radius: 9.5cqw;
+}
+
+.sg-dev-galaxy .sg-dev-screen {
+  border-radius: 8.2cqw;
+}
+
+.sg-dev-status {
   position: relative;
-  width: 100%;
-  aspect-ratio: 800 / 110;
-  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 15cqw;
+  padding: 2cqw 8cqw 0;
+  color: #fff;
 }
 
-.sg-device-island {
+.sg-dev-galaxy .sg-dev-status {
+  height: 13cqw;
+  padding: 1cqw 7cqw 0;
+}
+
+.sg-dev-time {
+  font-size: 4.3cqw;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.sg-dev-galaxy .sg-dev-time {
+  font-size: 3.7cqw;
+  font-weight: 500;
+}
+
+.sg-dev-icons {
+  height: 3cqw;
+  width: auto;
+  fill: currentColor;
+}
+
+/* Dynamic Island: about a quarter smaller than on the 17 Pro. */
+.sg-dev-cam {
   position: absolute;
-  top: 28%;
+  top: 3.6cqw;
   left: 50%;
+  width: 21cqw;
+  height: 6.6cqw;
   transform: translateX(-50%);
-  width: 30%;
-  aspect-ratio: 3.4 / 1;
   border-radius: 999px;
   background: #000;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.07);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09);
 }
 
-/* Home indicator area. */
-.sg-device-bottom {
+.sg-dev-galaxy .sg-dev-cam {
+  top: 3.4cqw;
+  width: 3cqw;
+  height: 3cqw;
+  background: radial-gradient(circle at 40% 35%, #27303a, #000 62%);
+  box-shadow: 0 0 0 0.5cqw #060708;
+}
+
+.sg-dev-shots {
   position: relative;
-  width: 100%;
-  aspect-ratio: 800 / 70;
-  background: #000;
+  aspect-ratio: 800 / 1422;
 }
 
-.sg-device-bar {
+.sg-dev-shot {
   position: absolute;
-  bottom: 32%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 700ms ease;
+}
+
+/* Home indicator, in the colour of the app's tab bar. */
+.sg-dev-home {
+  position: relative;
+  height: 9cqw;
+  background: #1c1c1c;
+}
+
+.sg-dev-home span {
+  position: absolute;
+  bottom: 2.4cqw;
   left: 50%;
+  width: 34cqw;
+  height: 1.2cqw;
   transform: translateX(-50%);
-  width: 34%;
-  height: 2px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.sg-dev-galaxy .sg-dev-home {
+  height: 10cqw;
+}
+
+.sg-dev-galaxy .sg-dev-home span {
+  bottom: 3.4cqw;
+  width: 26cqw;
+  height: 0.9cqw;
+  background: rgba(255, 255, 255, 0.5);
 }
 
 /* Side keys. */
-.sg-device-key {
+.sg-dev-key {
   position: absolute;
-  width: 1.1%;
-  background: linear-gradient(90deg, #2c323c, #9aa3b2 55%, #434a57);
-  border-radius: 1px;
+  width: 1cqw;
+  border-radius: 0.4cqw;
 }
 
-.sg-device-silent {
-  left: -0.9%;
-  top: 16%;
-  height: 2.6%;
+.sg-dev-key-l {
+  left: -0.75cqw;
 }
 
-.sg-device-volup {
-  left: -0.9%;
-  top: 22%;
-  height: 5%;
+.sg-dev-key-r {
+  right: -0.75cqw;
 }
 
-.sg-device-voldown {
-  left: -0.9%;
-  top: 28.5%;
-  height: 5%;
+.sg-dev-iphone .sg-dev-key {
+  background: linear-gradient(90deg, #5d6a75, #d5e0e8 55%, #7c8a96);
 }
 
-.sg-device-power {
-  right: -0.9%;
-  top: 24%;
-  height: 7.5%;
+.sg-dev-galaxy .sg-dev-key {
+  background: linear-gradient(90deg, #26282d, #868a92 55%, #3b3e44);
+}
+
+/* Camera Control sits flush with the rail. */
+.sg-dev-iphone .sg-dev-key-flat {
+  right: -0.25cqw;
+  width: 0.6cqw;
+  background: #2f3942;
+}
+
+/* iPhone Duo. The stage is the open device; the left half is a flap that
+   turns around the hinge, with the cover screen on its back. */
+.sg-duo-stage {
+  position: relative;
+  aspect-ratio: 1.4;
+  perspective: 260cqw;
+}
+
+/* Same top-to-bottom rail on both halves, so they meet cleanly at the hinge. */
+.sg-duo-half,
+.sg-duo-cover {
+  background: linear-gradient(180deg, #b4c1cb 0%, #6f7d89 22%, #55626d 70%, #9aa8b3 100%);
+}
+
+.sg-duo-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  padding: 1.5cqw 1.5cqw 1.5cqw 0;
+  border-radius: 0.6cqw 6cqw 6cqw 0.6cqw;
+  box-shadow: 0 9cqw 16cqw -7cqw rgba(0, 0, 0, 0.9);
+}
+
+.sg-duo-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+}
+
+.sg-duo-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.sg-duo-left {
+  padding: 1.5cqw 0 1.5cqw 1.5cqw;
+  border-radius: 6cqw 0.6cqw 0.6cqw 6cqw;
+}
+
+.sg-duo-pane {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.sg-duo-right .sg-duo-pane {
+  border-radius: 0 4.6cqw 4.6cqw 0;
+}
+
+.sg-duo-left .sg-duo-pane {
+  border-radius: 4.6cqw 0 0 4.6cqw;
+}
+
+/* The crease: a soft shadow on both sides of the hinge. */
+.sg-duo-pane::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3.2cqw;
+  pointer-events: none;
+}
+
+.sg-duo-right .sg-duo-pane::after {
+  left: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.sg-duo-left .sg-duo-pane::after {
+  right: 0;
+  background: linear-gradient(270deg, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.sg-duo-shot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Back of the flap: the cover screen, hinge on the left. */
+.sg-duo-cover {
+  transform: rotateY(180deg);
+  padding: 1.5cqw 1.5cqw 1.5cqw 2.3cqw;
+  border-radius: 1.6cqw 6cqw 6cqw 1.6cqw;
+}
+
+.sg-duo-cover-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 3.4cqw 4.6cqw 4.6cqw 3.4cqw;
+  background: #000;
+}
+
+.sg-duo-cover-screen .sg-duo-shot {
+  flex: 1;
+  min-height: 0;
+}
+
+.sg-duo-cover-status {
+  position: relative;
+  height: 5.4cqw;
+  flex: none;
+}
+
+.sg-duo-cover-cam {
+  position: absolute;
+  top: 1.7cqw;
+  left: 50%;
+  width: 8.4cqw;
+  height: 2.7cqw;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #000;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Hero: the three devices together. */
+.sg-stage {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 1 / 1.02;
+}
+
+.sg-stage > * {
+  position: absolute;
+}
+
+.sg-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--sg-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  color: var(--sg-muted);
 }
 
 .sg-btn {

@@ -32,6 +32,8 @@ export type SetgridContent = {
     ctaSupport: string;
     ctaFeatures: string;
   };
+  /** The "every screen" block with the folding iPhone Duo. */
+  devices: { title: string; text: string };
   featuresTitle: string;
   /** One per screenshot, same order as SETGRID_SHOTS. */
   features: { title: string; text: string }[];

@@ -1,6 +1,6 @@
 # MGS Website — Setup & Architectuur
 
-> Laatst bijgewerkt: **26 november 2026 — 19:35**
+> Laatst bijgewerkt: **28 november 2026 — 09:51**
 > Dit document is de bron voor sitemap en architectuur (Notion wordt niet meer gebruikt). De git-hook `.githooks/post-commit` herinnert eraan dit bij te werken.
 
 ---
@@ -29,11 +29,17 @@ Losstaande productsite voor de Setgrid-app (voorheen FitTrack). Staat bewust bui
 | Route | Bestand | Omschrijving |
 |---|---|---|
 | `/setgrid` | `app/setgrid/page.tsx` | Stuurt door naar de taal uit `Accept-Language` |
-| `/setgrid/[lang]` | `app/setgrid/[lang]/page.tsx` | Hero, 7 functies met echte app-screenshots, Q&A (FAQPage JSON-LD), supportformulier |
+| `/setgrid/[lang]` | `app/setgrid/[lang]/page.tsx` | Hero met drie geanimeerde toestellen, 7 functies met echte app-screenshots (om en om iPhone / Galaxy), blok "elk scherm" met de vouwbare iPhone Duo, Q&A (FAQPage JSON-LD), supportformulier |
 | `/setgrid/[lang]/support` | `app/setgrid/[lang]/support/page.tsx` | Klantenservice: hetzelfde formulier op een eigen pagina |
 | `/setgrid/[lang]/terms` | `app/setgrid/[lang]/terms/page.tsx` | Algemene voorwaarden van de app |
 
-Screenshots staan in een telefoonframe: `src/components/setgrid/phone.tsx` (rail, bezel, dynamic island, home-indicator; alles in procenten van de framebreedte).
+Screenshots staan in toestel-mockups, getekend in CSS (geen afbeeldingen): `src/components/setgrid/devices.tsx` (client component, Framer Motion).
+- `SetgridPhone` — `model="iphone"` (iPhone 18 Pro, kleiner Dynamic Island) of `model="galaxy"` (Galaxy S26 Ultra, punch-hole). Meerdere `shots` = automatisch doorwisselen.
+- `SetgridDuo` — iPhone Duo: start dicht (coverscherm), klapt open naar twee schermen naast elkaar, en weer dicht.
+- `SetgridFloat` — laat een toestel één keer binnenkomen bij scrollen en daarna langzaam zweven.
+- Alle maten in `cqw` (container-eenheden), stijlen in `setgrid.css` (`.sg-dev`, `.sg-duo`, `.sg-stage`). Bij "reduce motion" staat alles stil.
+
+Hoe Setgrid klinkt, eruitziet en getoond wordt (boodschap, claims, kleuren, regels voor de mockups): `docs/SETGRID-PLAYBOOK.md`.
 
 Teksten: `src/content/setgrid/<lang>.ts` (één bestand per taal, type in `types.ts`). Beeld: `public/setgrid/shots/<lang>/1…7.jpg` + `public/setgrid/icon-512.png`, overgenomen uit de Play-store-assets van de app.
 
