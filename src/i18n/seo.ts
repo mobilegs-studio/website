@@ -15,7 +15,7 @@ const SEO: Record<"nl" | "en" | "de", Record<PageKey, Entry>> = {
     diensten: { title: "Diensten", description: "AI-tooling, dashboards, websites, webapps en native apps. Bekijk wat we bouwen en voor wie." },
     portfolio: { title: "Portfolio", description: "Projecten en interactieve demo's: probeer zelf wat we kunnen bouwen." },
     faq: { title: "Veelgestelde vragen", description: "Antwoorden over prijs, planning, werkwijze en onderhoud." },
-    over: { title: "Over", description: "Mobile Growth Studio is het label van Hendrik Polinder, gevestigd in Hilversum." },
+    over: { title: "Over", description: "Mobile Growth Studio is een freelance studio, gevestigd in Hilversum." },
     contact: { title: "Contact", description: "Stuur een bericht, app ons of plan direct een gratis call van 30 minuten." },
   },
   en: {
@@ -27,7 +27,7 @@ const SEO: Record<"nl" | "en" | "de", Record<PageKey, Entry>> = {
     diensten: { title: "Services", description: "AI tooling, dashboards, websites, web apps and native apps. See what we build and who it's for." },
     portfolio: { title: "Portfolio", description: "Projects and interactive demos: try what we can build yourself." },
     faq: { title: "FAQ", description: "Answers about pricing, timelines, how we work and maintenance." },
-    over: { title: "About", description: "Mobile Growth Studio is the label of Hendrik Polinder, based in Hilversum, the Netherlands." },
+    over: { title: "About", description: "Mobile Growth Studio is a freelance studio based in Hilversum, the Netherlands." },
     contact: { title: "Contact", description: "Send a message, WhatsApp us or book a free 30-minute call right away." },
   },
   de: {
@@ -39,7 +39,7 @@ const SEO: Record<"nl" | "en" | "de", Record<PageKey, Entry>> = {
     diensten: { title: "Leistungen", description: "KI-Tools, Dashboards, Websites, Web-Apps und native Apps. Sehen Sie, was wir bauen und für wen." },
     portfolio: { title: "Portfolio", description: "Projekte und interaktive Demos: Probieren Sie selbst aus, was wir bauen können." },
     faq: { title: "Häufige Fragen", description: "Antworten zu Preis, Zeitplan, Arbeitsweise und Wartung." },
-    over: { title: "Über uns", description: "Mobile Growth Studio ist das Label von Hendrik Polinder mit Sitz in Hilversum, Niederlande." },
+    over: { title: "Über uns", description: "Mobile Growth Studio ist ein Freelance-Studio mit Sitz in Hilversum, Niederlande." },
     contact: { title: "Kontakt", description: "Schreiben Sie uns, per WhatsApp oder buchen Sie direkt ein kostenloses 30-Minuten-Gespräch." },
   },
 };

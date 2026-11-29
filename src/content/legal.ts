@@ -17,7 +17,6 @@ export type LegalContent = {
 };
 
 const COMPANY = "Mobile Growth Studio";
-const OWNER = "Hendrik Polinder";
 const EMAIL = "info@mobilegrowthstudio.com";
 
 export const legal: Record<"nl" | "en" | "de", LegalContent> = {
@@ -31,7 +30,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Wie zijn wij",
           body: [
-            `${COMPANY} is een eenmanszaak en de handelsnaam van ${OWNER}, gevestigd in Hilversum.`,
+            `${COMPANY} is een eenmanszaak, gevestigd in Hilversum.`,
             "Adres: [Vestigingsadres], Hilversum",
             "KvK-nummer: [KvK-nummer]",
             "BTW-id: [BTW-id]",
@@ -109,7 +108,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Definities",
           body: [
-            `${COMPANY}: de eenmanszaak en handelsnaam van ${OWNER}, gevestigd in Hilversum.`,
+            `${COMPANY}: een eenmanszaak, gevestigd in Hilversum.`,
             `Opdrachtgever: de partij die met ${COMPANY} een overeenkomst aangaat.`,
             `Overeenkomst: elke afspraak tussen ${COMPANY} en opdrachtgever over het leveren van diensten.`,
           ],
@@ -233,7 +232,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Who we are",
           body: [
-            `${COMPANY} is a sole proprietorship and the trading name of ${OWNER}, based in Hilversum, the Netherlands.`,
+            `${COMPANY} is a sole proprietorship based in Hilversum, the Netherlands.`,
             "Address: [Vestigingsadres], Hilversum",
             "Chamber of Commerce (KvK): [KvK-nummer]",
             "VAT ID: [BTW-id]",
@@ -311,7 +310,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Definitions",
           body: [
-            `${COMPANY}: the sole proprietorship and trading name of ${OWNER}, based in Hilversum.`,
+            `${COMPANY}: a sole proprietorship based in Hilversum.`,
             `Client: the party entering into an agreement with ${COMPANY}.`,
             `Agreement: any arrangement between ${COMPANY} and the client regarding the delivery of services.`,
           ],
@@ -435,7 +434,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Wer wir sind",
           body: [
-            `${COMPANY} ist ein Einzelunternehmen und der Handelsname von ${OWNER} mit Sitz in Hilversum, Niederlande.`,
+            `${COMPANY} ist ein Einzelunternehmen mit Sitz in Hilversum, Niederlande.`,
             "Adresse: [Vestigingsadres], Hilversum",
             "Handelsregister (KvK): [KvK-nummer]",
             "USt-IdNr.: [BTW-id]",
@@ -513,7 +512,7 @@ export const legal: Record<"nl" | "en" | "de", LegalContent> = {
         {
           heading: "1. Definitionen",
           body: [
-            `${COMPANY}: das Einzelunternehmen und der Handelsname von ${OWNER} mit Sitz in Hilversum.`,
+            `${COMPANY}: ein Einzelunternehmen mit Sitz in Hilversum.`,
             `Auftraggeber: die Partei, die einen Vertrag mit ${COMPANY} schließt.`,
             `Vertrag: jede Vereinbarung zwischen ${COMPANY} und dem Auftraggeber über die Erbringung von Leistungen.`,
           ],

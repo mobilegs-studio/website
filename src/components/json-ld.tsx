@@ -11,11 +11,6 @@ export function OrganizationJsonLd() {
         logo: "https://www.mobilegrowthstudio.com/icon.png",
         description:
           "Mobile Growth Studio bouwt webapps, native apps, AI tooling, dashboards en websites voor MKB-ers en ZZP-ers. Geen jargon, wel resultaat.",
-        founder: {
-          "@type": "Person",
-          name: "Hendrik Polinder",
-          jobTitle: "Senior Growth Manager & Digitaal Consultant",
-        },
         address: {
           "@type": "PostalAddress",
           addressLocality: "Hilversum",

@@ -17,7 +17,7 @@ Alle routes draaien onder `src/app`. Publieke pagina's zitten onder `[locale]` (
 | `/[locale]/portfolio` | `app/[locale]/portfolio/page.tsx` | Portfolio: cases-carousel en demo-galerij |
 | `/[locale]/gesprek` | `app/[locale]/gesprek/page.tsx` | Gratis call van 30 min plannen: Cal.com-embed via `NEXT_PUBLIC_CAL_LINK` (zonder die variabele: verwijzing naar contact) |
 | `/[locale]/faq` | `app/[locale]/faq/page.tsx` | Veelgestelde vragen |
-| `/[locale]/over` | `app/[locale]/over/page.tsx` | Over Hendrik / MGS |
+| `/[locale]/over` | `app/[locale]/over/page.tsx` | Over MGS |
 | `/[locale]/contact` | `app/[locale]/contact/page.tsx` | Contactformulier (Resend) |
 | `/[locale]/privacy` | `app/[locale]/privacy/page.tsx` | Privacyverklaring (legal-doc) |
 | `/[locale]/voorwaarden` | `app/[locale]/voorwaarden/page.tsx` | Algemene voorwaarden (legal-doc) |

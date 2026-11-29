@@ -301,9 +301,9 @@ export const translations = {
     },
     about: {
       label: "Over",
-      heading: "Hendrik Polinder.",
+      heading: "Mobile Growth Studio.",
       bio: [
-        "Mobile Growth Studio is het freelance label van Hendrik Polinder — senior growth manager en digitaal consultant gevestigd in Hilversum.",
+        "Mobile Growth Studio is een freelance label voor growth en digitale producten, gevestigd in Hilversum.",
         "We helpen MKB-ers en ZZP-ers met het bouwen van digitale producten die echt werken. Geen overbodig advies, geen ingewikkelde trajecten — gewoon bouwen wat je nodig hebt.",
         "Van webapp tot native app tot AI-tooling: we nemen het technische gedeelte uit handen zodat jij je kunt focussen op je bedrijf.",
       ],
@@ -791,9 +791,9 @@ export const translations = {
     },
     about: {
       label: "About",
-      heading: "Hendrik Polinder.",
+      heading: "Mobile Growth Studio.",
       bio: [
-        "Mobile Growth Studio is the freelance label of Hendrik Polinder — senior growth manager and digital consultant based in Hilversum, Netherlands.",
+        "Mobile Growth Studio is a freelance label for growth and digital products, based in Hilversum, Netherlands.",
         "We help SMEs and freelancers build digital products that actually work. No unnecessary advice, no complicated processes — just building what you need.",
         "From webapp to native app to AI tooling: we handle the technical side so you can focus on your business.",
       ],
@@ -1278,9 +1278,9 @@ export const translations = {
     },
     about: {
       label: "Über uns",
-      heading: "Hendrik Polinder.",
+      heading: "Mobile Growth Studio.",
       bio: [
-        "Mobile Growth Studio ist das Freelance-Label von Hendrik Polinder — Senior Growth Manager und digitaler Consultant mit Sitz in Hilversum, Niederlande.",
+        "Mobile Growth Studio ist ein Freelance-Label für Growth und digitale Produkte mit Sitz in Hilversum, Niederlande.",
         "Wir helfen kleinen und mittleren Unternehmen dabei, digitale Produkte zu entwickeln, die wirklich funktionieren. Keine unnötigen Beratungen, keine komplizierten Prozesse — einfach bauen, was Sie brauchen.",
         "Vom Webapp über native Apps bis zu KI-Tools: Wir übernehmen den technischen Teil, damit Sie sich auf Ihr Unternehmen konzentrieren können.",
       ],

@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     "digitale oplossingen ZZP",
     "Mobile Growth Studio",
   ],
-  authors: [{ name: "Hendrik Polinder", url: BASE_URL }],
-  creator: "Hendrik Polinder",
+  authors: [{ name: "Mobile Growth Studio", url: BASE_URL }],
+  creator: "Mobile Growth Studio",
   publisher: "Mobile Growth Studio",
   alternates: {
     canonical: BASE_URL,

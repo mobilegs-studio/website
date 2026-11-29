@@ -3,7 +3,7 @@ import { getTranslations } from "@/i18n/translations";
 import ContactForm from "../contact/contact-form";
 
 // Plan een gratis call van 30 minuten. De agenda is een Cal.com-embed
-// (synct met Hendriks agenda, blokkeert bezette tijden, stuurt uitnodigingen).
+// (synct met de agenda van de eigenaar, blokkeert bezette tijden, stuurt uitnodigingen).
 // Stel de link in met NEXT_PUBLIC_CAL_LINK, bijv. "mobilegrowthstudio/30min".
 const CAL_LINK = process.env.NEXT_PUBLIC_CAL_LINK;
 
