@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   motion,
@@ -122,6 +123,29 @@ export default function Home({
         />
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
           <div>
+            <Link
+              href={`/setgrid/${locale}`}
+              className="group mb-8 inline-flex max-w-full items-center gap-3 rounded-full border border-(--color-border) bg-(--color-surface) py-1.5 pr-4 pl-1.5 text-sm transition-colors hover:border-(--color-accent)"
+            >
+              <Image
+                src="/setgrid/icon-512.png"
+                alt=""
+                width={28}
+                height={28}
+                priority
+                className="shrink-0 rounded-lg"
+              />
+              <span className="shrink-0 rounded-full bg-(--color-accent) px-2 py-0.5 text-[11px] font-semibold tracking-wide text-white uppercase">
+                {h.setgrid.badge}
+              </span>
+              <span className="min-w-0 truncate font-medium text-(--color-foreground)">
+                {h.setgrid.text}
+              </span>
+              <span className="hidden shrink-0 items-center gap-1 text-(--color-muted-light) group-hover:text-(--color-foreground) sm:inline-flex">
+                {h.setgrid.link}
+                <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
+              </span>
+            </Link>
             <p className="text-xs tracking-[0.25em] uppercase text-(--color-muted-light) mb-6">
               {h.label}
             </p>
